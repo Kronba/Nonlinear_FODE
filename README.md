@@ -9,6 +9,7 @@ where $f(u(t),t)$ is a nonlinear term of $u(t)$.
 The main content can be divided into four parties, front knowledge, discrete scheme , proof of convegence, and numerical result.
 
 $n=1$:
+
 $$\begin{align*}\frac{1}{\tau^\alpha} \omega_{0} (U^1 - U^0) &= (\lambda + \rho) U^1 - (\rho + \kappa) E_q^n(U) \\&= (\lambda + \rho) U^1 - (\rho + \kappa) (U^1 - U^0) \\&= (\lambda - \kappa) U^1 + (\rho + \kappa) U^0 \\[w_{0} - \tau^\alpha (\lambda - \kappa)] U^1 &= [w_{0} + \tau^\alpha (\rho + \kappa)] U^0 \\U^1 &= \frac{w_{0} + \tau^\alpha (\rho + \kappa)}{w_{0} - \tau^\alpha (\lambda - \kappa)} U^0\end{align*}$$
 
 $n>1$:
